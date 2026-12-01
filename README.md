@@ -1,4 +1,13 @@
 # Aria
+
+This is all-but abandoned. I ended up relying too much on an LLM to write
+the backend one opcode at a time and just got demotivated to continue working
+on this. Maybe one day I'll actually write something, I still want a
+simple language I can embed into [iris](https://github.com/ttibsi/iris)
+
+You can see the `execution` branch for how far I got with the backend
+
+#######################
 A simple scripting language with BASIC-like syntax that is designed to be
 embedded into other applications, written in standard C23 with no compiler
 extensions.
